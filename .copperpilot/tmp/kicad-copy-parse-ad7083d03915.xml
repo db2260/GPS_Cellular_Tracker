@@ -1,0 +1,2876 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\test1\OneDrive\Desktop\Reedmesh\kicad_gps_tracker\.copperpilot\tmp\kicad-copy-9afb7b535bd3.kicad_sch</source>
+    <date>2026-12-19T02:56:56</date>
+    <tool>Eeschema 10.0.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ESP32 + EC200U GPS Tracker</title>
+        <company>Reedmesh assessment</company>
+        <rev>A</rev>
+        <date>2026-12-18</date>
+        <source>kicad-copy-9afb7b535bd3.kicad_sch</source>
+        <comment number="1" value="Starter schematic generated from netlist; modem and power IC pins are names only"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9eb7707-87d1-45d3-9b1b-0e403c4a89de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>417e9b9f-58f7-4fa5-af95-29944816de67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47700c9b-de57-4a29-9bb1-6dd05c1556da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2097457a-bfe0-4dca-9832-27f038df7101</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1002144d-0e36-4b37-8a42-014e2da56257</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45f170b8-cb98-4ad3-871a-75043057e35d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>007ebc0a-473b-422d-8498-306991187e57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f49d4fed-09c1-4702-86ca-19639fdec3c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>470uF polymer</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3cb1b8a-8186-4516-8cbc-6b1217385c4c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f178c4de-fdc0-4256-a57c-3133ca9dbc99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b8c6a1b-3690-4edd-a3a7-a1592edb29ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>33pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41cb2660-3e8c-43d8-b6bf-f26dccbfdcec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9572e08-526d-4d80-bb83-391adfc95dbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75709455-d252-468f-a916-d558705d8326</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>063fe748-eebe-4a83-b130-26c02b9b0c91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c3a6e57-ff67-4240-98b8-03ff92bd2065</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f80f1936-7a17-4e72-a0dc-4dce9e86336b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7caba477-b8f7-4505-8c26-54b50010a83f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e788df08-a138-42ff-b0b9-fb0c61b65035</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>33pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c20cf1e3-b3c9-4c10-9ec0-d6197979e356</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>33pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ba522b2-3af9-4382-971e-50aea791b287</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>33pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59a93c87-e35c-4e3a-8b67-3fc158fc01ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>DNP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f265b1b-9cd3-4ecd-9b75-628bb40019b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>DNP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>faaa93d3-f330-4e5b-86cf-0e120c6ac21a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>DNP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecdc5d6e-65bf-40e2-8dc8-ad6b5f511a03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>DNP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_C" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2737c381-6558-443c-b437-59cd5bb11a72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED red CHG</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_DK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aec9b300-70ef-4050-8387-c13583e9802f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>LED green STAT</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_DK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74721786-58c6-4ce5-adc1-ac90ecb06abe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>SIM TVS array &lt;=15pF</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_D3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1da17d6a-c26f-4533-9ff1-b53832d3b0f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C 16-pin</value>
+      <footprint>Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0058cb0-14c9-401e-acd2-d3b77f6d1a83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A12"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A9"/>
+            <pin num="B1"/>
+            <pin num="B12"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Battery JST-PH 2</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf42f9bd-08e8-401e-bd97-8138efcf0306</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Prog 1x6</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>272e80ab-2abd-4ee6-a50f-d2da34b6804a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Nano-SIM push-push</value>
+      <footprint>footprints:SIM-SMD_SMN-303</footprint>
+      <fields>
+        <field name="Footprint">footprints:SIM-SMD_SMN-303</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52bc065e-17ef-4da5-b3f7-d1c564d2e750</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>U.FL LTE</value>
+      <footprint>Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4742705-a573-41a5-941e-443bf985d4fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>U.FL GNSS</value>
+      <footprint>Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_J5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>093610f9-de7e-4626-8dee-1afb9d335d53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>1.5uH XFL4020-152ME</value>
+      <footprint>Inductor_SMD:L_Coilcraft_XxL4020</footprint>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Coilcraft_XxL4020</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_L" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5cfc607-04a6-438d-ab83-bcc42e629a4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>MMBT3904</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_Q1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8433127b-1e74-4a77-9c46-577a15f21e17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>MMBT3904</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_Q2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49836279-1199-4f30-a0e9-e9e54d0b3b7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8acded9-2eb6-4921-bdf2-5346488168a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>473ec617-1d76-4dda-8fac-421e47e90b0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0beae5b-4d51-4bd9-8cf8-bc16b67372bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1.5k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0d76303-0fb4-4301-a070-bf0e614d9659</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abfb0789-cc95-48ca-84f5-7695451e7987</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abda8e93-7d4d-4257-a354-08a574a6a8ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>540d9923-3b5a-4cff-b10f-511b40892cef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7fe78b4f-cb9e-406a-b8f5-cfecca55a911</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1.2M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d777caf0-d95b-4114-bdf5-c80548b1cb79</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>180k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b42404b-b18b-4a77-8917-388a5bee903f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d258d02-b175-4181-93b0-435575e59672</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ad4dd27-daf6-42d5-8d53-b56767e54269</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7c84c77-2780-4257-ba0d-a8ca00c1bb35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f8aa8a8-6e05-4b98-bf4e-66c41204e680</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcf03249-613c-4c86-ae71-8a2937c2ee5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>167ba0b5-bff7-4f46-b174-35bda5bf7517</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fb83668-09fc-479f-82f0-680477165872</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35849be5-10c9-42f6-9576-7638aac7e41f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26a77c73-389e-404c-ab9c-2d7e5bfce6b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb603d62-e067-4b74-9bec-bb28f481ad63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d58251f-ff76-4dd5-9d95-7f1467ecd65a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>Button_Switch_SMD:SW_SPST_PTS810</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_PTS810</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_SW" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0faa11e1-cac5-4024-a434-f350583dda87</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>BOOT</value>
+      <footprint>Button_Switch_SMD:SW_SPST_PTS810</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_PTS810</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="T_SW" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd06a01a-785f-4035-96f4-cf4b98dea7e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc387fb5-6003-49c5-ad57-af4521bdf607</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb0747f4-d3a8-4903-a9e2-32837d213710</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99c1046f-4042-40e9-a5d0-4c57e9e1a914</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c2be943-a4ae-4ad6-bdaf-a30ebc166b3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>337f4fe7-e207-40f7-9a15-7bca862aae91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6633662-e6df-41b0-a7ed-3f8862a63b45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_TP7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b675cea7-bf32-4d63-9a19-72692d774e14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BQ24074RGTR</value>
+      <footprint>Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55f3bfcc-22a1-4e72-b3b8-7d92ec63c3c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="13"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="16"/>
+            <pin num="12"/>
+            <pin num="1"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>DW01A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35642198-cead-428b-8856-bbf68550df97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>FS8205A</value>
+      <footprint>Package_SO:TSSOP-8_4.4x3mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-8_4.4x3mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d57b17e-826c-4014-8b91-d336c27566c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="8"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS63020DSJR</value>
+      <footprint>Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:DFN-14-1EP_3x4mm_P0.5mm_EP1.7x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f186c302-e7c9-4b3d-a40c-0cbc7ae52e8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="15"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TLV75733PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f207af1c-7818-49b3-8e1b-a1ebfd631e16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>ESP32-WROOM-32E-N4</value>
+      <footprint>RF_Module:ESP32-WROOM-32</footprint>
+      <fields>
+        <field name="Footprint">RF_Module:ESP32-WROOM-32</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9e53d5e-7daf-4a14-bf42-3e26773c47e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="15"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="38"/>
+            <pin num="39"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>EC200U (variant TBD)</value>
+      <footprint>footprints:XCVR_EC200UCNAB-N05-SNNSA</footprint>
+      <fields>
+        <field name="Footprint">footprints:XCVR_EC200UCNAB-N05-SNNSA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6e562e5-b679-4a14-b22f-7904802b7f8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+            <pin num="60"/>
+            <pin num="7"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="104"/>
+            <pin num="106"/>
+            <pin num="107"/>
+            <pin num="89"/>
+            <pin num="19"/>
+            <pin num="22"/>
+            <pin num="36"/>
+            <pin num="46"/>
+            <pin num="108"/>
+            <pin num="48"/>
+            <pin num="109"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="52"/>
+            <pin num="53"/>
+            <pin num="54"/>
+            <pin num="56"/>
+            <pin num="110"/>
+            <pin num="111"/>
+            <pin num="112"/>
+            <pin num="105"/>
+            <pin num="72"/>
+            <pin num="76"/>
+            <pin num="85"/>
+            <pin num="86"/>
+            <pin num="87"/>
+            <pin num="88"/>
+            <pin num="90"/>
+            <pin num="91"/>
+            <pin num="92"/>
+            <pin num="93"/>
+            <pin num="94"/>
+            <pin num="95"/>
+            <pin num="96"/>
+            <pin num="97"/>
+            <pin num="98"/>
+            <pin num="99"/>
+            <pin num="100"/>
+            <pin num="101"/>
+            <pin num="102"/>
+            <pin num="103"/>
+            <pin num="67"/>
+            <pin num="68"/>
+            <pin num="65"/>
+            <pin num="64"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="49"/>
+            <pin num="47"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>SN74AVC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1337b011-fde3-467d-9982-fcb4fece7051</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U9">
+      <value>SN74AVC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e3c101b-c553-4ba7-8473-4fa9a21a6851</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>SN74AVC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>597ede94-fb14-4305-b279-e42ce8289049</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>SN74AVC1T45DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="reedmesh" part="B_U10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value=".copperpilot/tmp/kicad-copy-9afb7b535bd3.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0825014-c73e-47c3-b9c1-185c2aa4174f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="reedmesh" part="B_D3">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="2" type="passive"/>
+        <pin num="4" name="3" type="passive"/>
+        <pin num="6" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CELL+" type="passive"/>
+        <pin num="2" name="CELL-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="passive"/>
+        <pin num="2" name="RST" type="passive"/>
+        <pin num="3" name="CLK" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="6" name="IO" type="passive"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SIG" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="SIG" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="TXD0" type="passive"/>
+        <pin num="4" name="RXD0" type="passive"/>
+        <pin num="5" name="EN" type="passive"/>
+        <pin num="6" name="IO0" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="passive"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP2">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP3">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP4">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP5">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP6">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_TP7">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="10" name="IO25" type="passive"/>
+        <pin num="12" name="IO27" type="passive"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="25" name="IO0" type="passive"/>
+        <pin num="26" name="IO33" type="passive"/>
+        <pin num="27" name="IO16" type="passive"/>
+        <pin num="28" name="IO17" type="passive"/>
+        <pin num="30" name="IO18" type="passive"/>
+        <pin num="31" name="IO19" type="passive"/>
+        <pin num="34" name="RXD0" type="passive"/>
+        <pin num="35" name="TXD0" type="passive"/>
+        <pin num="38" name="GND" type="passive"/>
+        <pin num="39" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U10">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="B" type="passive"/>
+        <pin num="5" name="DIR" type="passive"/>
+        <pin num="6" name="VCCB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U11">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D12" type="passive"/>
+        <pin num="2" name="S1" type="passive"/>
+        <pin num="3" name="S1" type="passive"/>
+        <pin num="4" name="G1" type="passive"/>
+        <pin num="5" name="G2" type="passive"/>
+        <pin num="6" name="S2" type="passive"/>
+        <pin num="7" name="S2" type="passive"/>
+        <pin num="8" name="D12" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="7" name="VDD_EXT" type="passive"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="14" name="USIM_VDD" type="passive"/>
+        <pin num="15" name="USIM_DATA" type="passive"/>
+        <pin num="16" name="USIM_CLK" type="passive"/>
+        <pin num="17" name="USIM_RST" type="passive"/>
+        <pin num="19" name="GND" type="passive"/>
+        <pin num="20" name="RESET_N" type="passive"/>
+        <pin num="21" name="PWRKEY" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+        <pin num="36" name="GND" type="passive"/>
+        <pin num="46" name="GND" type="passive"/>
+        <pin num="47" name="ANT_GNSS" type="passive"/>
+        <pin num="48" name="GND" type="passive"/>
+        <pin num="49" name="ANT_MAIN" type="passive"/>
+        <pin num="50" name="GND" type="passive"/>
+        <pin num="51" name="GND" type="passive"/>
+        <pin num="52" name="GND" type="passive"/>
+        <pin num="53" name="GND" type="passive"/>
+        <pin num="54" name="GND" type="passive"/>
+        <pin num="56" name="GND" type="passive"/>
+        <pin num="57" name="VBAT1" type="passive"/>
+        <pin num="58" name="VBAT1" type="passive"/>
+        <pin num="59" name="VBAT2" type="passive"/>
+        <pin num="60" name="VBAT2" type="passive"/>
+        <pin num="64" name="CTS" type="passive"/>
+        <pin num="65" name="RTS" type="passive"/>
+        <pin num="67" name="TXD" type="passive"/>
+        <pin num="68" name="RXD" type="passive"/>
+        <pin num="72" name="GND" type="passive"/>
+        <pin num="76" name="GND" type="passive"/>
+        <pin num="85" name="GND" type="passive"/>
+        <pin num="86" name="GND" type="passive"/>
+        <pin num="87" name="GND" type="passive"/>
+        <pin num="88" name="GND" type="passive"/>
+        <pin num="89" name="GND" type="passive"/>
+        <pin num="90" name="GND" type="passive"/>
+        <pin num="91" name="GND" type="passive"/>
+        <pin num="92" name="GND" type="passive"/>
+        <pin num="93" name="GND" type="passive"/>
+        <pin num="94" name="GND" type="passive"/>
+        <pin num="95" name="GND" type="passive"/>
+        <pin num="96" name="GND" type="passive"/>
+        <pin num="97" name="GND" type="passive"/>
+        <pin num="98" name="GND" type="passive"/>
+        <pin num="99" name="GND" type="passive"/>
+        <pin num="100" name="GND" type="passive"/>
+        <pin num="101" name="GND" type="passive"/>
+        <pin num="102" name="GND" type="passive"/>
+        <pin num="103" name="GND" type="passive"/>
+        <pin num="104" name="GND" type="passive"/>
+        <pin num="105" name="GND" type="passive"/>
+        <pin num="106" name="GND" type="passive"/>
+        <pin num="107" name="GND" type="passive"/>
+        <pin num="108" name="GND" type="passive"/>
+        <pin num="109" name="GND" type="passive"/>
+        <pin num="110" name="GND" type="passive"/>
+        <pin num="111" name="GND" type="passive"/>
+        <pin num="112" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="passive"/>
+        <pin num="2" name="BAT" type="passive"/>
+        <pin num="3" name="BAT" type="passive"/>
+        <pin num="4" name="CE" type="passive"/>
+        <pin num="5" name="EN2" type="passive"/>
+        <pin num="6" name="EN1" type="passive"/>
+        <pin num="8" name="VSS" type="passive"/>
+        <pin num="9" name="CHG" type="passive"/>
+        <pin num="10" name="OUT" type="passive"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP_(VSS)" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OD" type="passive"/>
+        <pin num="2" name="CS" type="passive"/>
+        <pin num="3" name="OC" type="passive"/>
+        <pin num="5" name="VCC" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VINA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="FB" type="passive"/>
+        <pin num="4" name="VOUT" type="passive"/>
+        <pin num="5" name="VOUT" type="passive"/>
+        <pin num="6" name="L2" type="passive"/>
+        <pin num="7" name="L2" type="passive"/>
+        <pin num="8" name="L1" type="passive"/>
+        <pin num="9" name="L1" type="passive"/>
+        <pin num="10" name="VIN" type="passive"/>
+        <pin num="11" name="VIN" type="passive"/>
+        <pin num="12" name="EN" type="passive"/>
+        <pin num="13" name="PS/SYNC" type="passive"/>
+        <pin num="15" name="PGND_(EP)" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="5" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U7">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="B" type="passive"/>
+        <pin num="5" name="DIR" type="passive"/>
+        <pin num="6" name="VCCB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="B" type="passive"/>
+        <pin num="5" name="DIR" type="passive"/>
+        <pin num="6" name="VCCB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="B_U9">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+        <pin num="4" name="B" type="passive"/>
+        <pin num="5" name="DIR" type="passive"/>
+        <pin num="6" name="VCCB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="T_C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="T_DK">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="T_L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="T_R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="reedmesh" part="T_SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="VCCA_1" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="DIR_5" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="VCCA_1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="OUT_5" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="VCCA_1" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="DIR_5" pintype="passive"/>
+      <node ref="U9" pin="1" pinfunction="VCCA_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/ANT_GNSS" class="Default">
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="SIG_1" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/ANT_GNSS_M" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U7" pin="47" pinfunction="ANT_GNSS_47" pintype="passive"/>
+    </net>
+    <net code="4" name="/ANT_MAIN" class="Default">
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="SIG_1" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/ANT_MAIN_M" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U7" pin="49" pinfunction="ANT_MAIN_49" pintype="passive"/>
+    </net>
+    <net code="6" name="/BAT_NEG" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="CELL-_2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="S1_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="S1_3" pintype="passive"/>
+    </net>
+    <net code="7" name="/CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/CHG_LED" class="Default">
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="/CHG_N" class="Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="CHG_9" pintype="passive"/>
+    </net>
+    <net code="11" name="/DW_CS" class="Default">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="CS_2" pintype="passive"/>
+    </net>
+    <net code="12" name="/DW_OC" class="Default">
+      <node ref="U2" pin="3" pinfunction="OC_3" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="G2_5" pintype="passive"/>
+    </net>
+    <net code="13" name="/DW_OD" class="Default">
+      <node ref="U2" pin="1" pinfunction="OD_1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="G1_4" pintype="passive"/>
+    </net>
+    <net code="14" name="/DW_VCC" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VCC_5" pintype="passive"/>
+    </net>
+    <net code="15" name="/EN" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="EN_5" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="EN_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/ESP_CTS" class="Default">
+      <node ref="U11" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="U6" pin="31" pinfunction="IO19_31" pintype="passive"/>
+    </net>
+    <net code="17" name="/ESP_RTS" class="Default">
+      <node ref="U10" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="U6" pin="30" pinfunction="IO18_30" pintype="passive"/>
+    </net>
+    <net code="18" name="/ESP_RX" class="Default">
+      <node ref="U6" pin="27" pinfunction="IO16_27" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="A_3" pintype="passive"/>
+    </net>
+    <net code="19" name="/ESP_TX" class="Default">
+      <node ref="U6" pin="28" pinfunction="IO17_28" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="A_3" pintype="passive"/>
+    </net>
+    <net code="20" name="/FB" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="FB_3" pintype="passive"/>
+    </net>
+    <net code="21" name="/FET_D" class="Default">
+      <node ref="U3" pin="1" pinfunction="D12_1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="D12_8" pintype="passive"/>
+    </net>
+    <net code="22" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J4" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="J4" pin="11" pinfunction="GND_11" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J4" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="J4" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="E_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="EP_(VSS)_17" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="CE_4" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="EN2_5" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VSS_8" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="DIR_5" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="S2_6" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="S2_7" pintype="passive"/>
+      <node ref="U4" pin="13" pinfunction="PS/SYNC_13" pintype="passive"/>
+      <node ref="U4" pin="15" pinfunction="PGND_(EP)_15" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="U6" pin="15" pinfunction="GND_15" pintype="passive"/>
+      <node ref="U6" pin="38" pinfunction="GND_38" pintype="passive"/>
+      <node ref="U6" pin="39" pinfunction="GND_39" pintype="passive"/>
+      <node ref="U7" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="U7" pin="100" pinfunction="GND_100" pintype="passive"/>
+      <node ref="U7" pin="101" pinfunction="GND_101" pintype="passive"/>
+      <node ref="U7" pin="102" pinfunction="GND_102" pintype="passive"/>
+      <node ref="U7" pin="103" pinfunction="GND_103" pintype="passive"/>
+      <node ref="U7" pin="104" pinfunction="GND_104" pintype="passive"/>
+      <node ref="U7" pin="105" pinfunction="GND_105" pintype="passive"/>
+      <node ref="U7" pin="106" pinfunction="GND_106" pintype="passive"/>
+      <node ref="U7" pin="107" pinfunction="GND_107" pintype="passive"/>
+      <node ref="U7" pin="108" pinfunction="GND_108" pintype="passive"/>
+      <node ref="U7" pin="109" pinfunction="GND_109" pintype="passive"/>
+      <node ref="U7" pin="110" pinfunction="GND_110" pintype="passive"/>
+      <node ref="U7" pin="111" pinfunction="GND_111" pintype="passive"/>
+      <node ref="U7" pin="112" pinfunction="GND_112" pintype="passive"/>
+      <node ref="U7" pin="19" pinfunction="GND_19" pintype="passive"/>
+      <node ref="U7" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="U7" pin="36" pinfunction="GND_36" pintype="passive"/>
+      <node ref="U7" pin="46" pinfunction="GND_46" pintype="passive"/>
+      <node ref="U7" pin="48" pinfunction="GND_48" pintype="passive"/>
+      <node ref="U7" pin="50" pinfunction="GND_50" pintype="passive"/>
+      <node ref="U7" pin="51" pinfunction="GND_51" pintype="passive"/>
+      <node ref="U7" pin="52" pinfunction="GND_52" pintype="passive"/>
+      <node ref="U7" pin="53" pinfunction="GND_53" pintype="passive"/>
+      <node ref="U7" pin="54" pinfunction="GND_54" pintype="passive"/>
+      <node ref="U7" pin="56" pinfunction="GND_56" pintype="passive"/>
+      <node ref="U7" pin="72" pinfunction="GND_72" pintype="passive"/>
+      <node ref="U7" pin="76" pinfunction="GND_76" pintype="passive"/>
+      <node ref="U7" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="U7" pin="85" pinfunction="GND_85" pintype="passive"/>
+      <node ref="U7" pin="86" pinfunction="GND_86" pintype="passive"/>
+      <node ref="U7" pin="87" pinfunction="GND_87" pintype="passive"/>
+      <node ref="U7" pin="88" pinfunction="GND_88" pintype="passive"/>
+      <node ref="U7" pin="89" pinfunction="GND_89" pintype="passive"/>
+      <node ref="U7" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="U7" pin="90" pinfunction="GND_90" pintype="passive"/>
+      <node ref="U7" pin="91" pinfunction="GND_91" pintype="passive"/>
+      <node ref="U7" pin="92" pinfunction="GND_92" pintype="passive"/>
+      <node ref="U7" pin="93" pinfunction="GND_93" pintype="passive"/>
+      <node ref="U7" pin="94" pinfunction="GND_94" pintype="passive"/>
+      <node ref="U7" pin="95" pinfunction="GND_95" pintype="passive"/>
+      <node ref="U7" pin="96" pinfunction="GND_96" pintype="passive"/>
+      <node ref="U7" pin="97" pinfunction="GND_97" pintype="passive"/>
+      <node ref="U7" pin="98" pinfunction="GND_98" pintype="passive"/>
+      <node ref="U7" pin="99" pinfunction="GND_99" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="DIR_5" pintype="passive"/>
+    </net>
+    <net code="23" name="/ILIM" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="24" name="/IO0" class="Default">
+      <node ref="J3" pin="6" pinfunction="IO0_6" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pintype="passive"/>
+      <node ref="U6" pin="25" pinfunction="IO0_25" pintype="passive"/>
+    </net>
+    <net code="25" name="/ISET" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="26" name="/MOD_CTS_OUT" class="Default">
+      <node ref="U11" pin="4" pinfunction="B_4" pintype="passive"/>
+      <node ref="U7" pin="64" pinfunction="CTS_64" pintype="passive"/>
+    </net>
+    <net code="27" name="/MOD_RTS_IN" class="Default">
+      <node ref="U10" pin="4" pinfunction="B_4" pintype="passive"/>
+      <node ref="U7" pin="65" pinfunction="RTS_65" pintype="passive"/>
+    </net>
+    <net code="28" name="/MOD_RXD" class="Default">
+      <node ref="U7" pin="68" pinfunction="RXD_68" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="B_4" pintype="passive"/>
+    </net>
+    <net code="29" name="/MOD_TXD" class="Default">
+      <node ref="U7" pin="67" pinfunction="TXD_67" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="B_4" pintype="passive"/>
+    </net>
+    <net code="30" name="/PWRKEY" class="Default">
+      <node ref="Q1" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="U7" pin="21" pinfunction="PWRKEY_21" pintype="passive"/>
+    </net>
+    <net code="31" name="/PWR_B" class="Default">
+      <node ref="Q1" pin="1" pinfunction="B_1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+    </net>
+    <net code="32" name="/PWR_IO" class="Default">
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U6" pin="10" pinfunction="IO25_10" pintype="passive"/>
+    </net>
+    <net code="33" name="/RESET_N" class="Default">
+      <node ref="Q2" pin="3" pinfunction="C_3" pintype="passive"/>
+      <node ref="U7" pin="20" pinfunction="RESET_N_20" pintype="passive"/>
+    </net>
+    <net code="34" name="/RST_B" class="Default">
+      <node ref="Q2" pin="1" pinfunction="B_1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="/RST_IO" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U6" pin="12" pinfunction="IO27_12" pintype="passive"/>
+    </net>
+    <net code="36" name="/RXD0" class="Default">
+      <node ref="J3" pin="4" pinfunction="RXD0_4" pintype="passive"/>
+      <node ref="U6" pin="34" pinfunction="RXD0_34" pintype="passive"/>
+    </net>
+    <net code="37" name="/STAT_IO" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U6" pin="26" pinfunction="IO33_26" pintype="passive"/>
+    </net>
+    <net code="38" name="/STAT_LED" class="Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+    </net>
+    <net code="39" name="/SW_L1" class="Default">
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="L1_8" pintype="passive"/>
+      <node ref="U4" pin="9" pinfunction="L1_9" pintype="passive"/>
+    </net>
+    <net code="40" name="/SW_L2" class="Default">
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="L2_6" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="L2_7" pintype="passive"/>
+    </net>
+    <net code="41" name="/SYS" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="OUT_10" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="OUT_11" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="EN1_6" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VINA_1" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="VIN_10" pintype="passive"/>
+      <node ref="U4" pin="11" pinfunction="VIN_11" pintype="passive"/>
+      <node ref="U4" pin="12" pinfunction="EN_12" pintype="passive"/>
+    </net>
+    <net code="42" name="/TS" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="TS_1" pintype="passive"/>
+    </net>
+    <net code="43" name="/TXD0" class="Default">
+      <node ref="J3" pin="3" pinfunction="TXD0_3" pintype="passive"/>
+      <node ref="U6" pin="35" pinfunction="TXD0_35" pintype="passive"/>
+    </net>
+    <net code="44" name="/USIM_CLK" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="2_3" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="CLK_3" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+    </net>
+    <net code="45" name="/USIM_CLK_M" class="Default">
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U7" pin="16" pinfunction="USIM_CLK_16" pintype="passive"/>
+    </net>
+    <net code="46" name="/USIM_DATA" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="IO_6" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="/USIM_DATA_M" class="Default">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U7" pin="15" pinfunction="USIM_DATA_15" pintype="passive"/>
+    </net>
+    <net code="48" name="/USIM_RST" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="D3" pin="4" pinfunction="3_4" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="RST_2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="49" name="/USIM_RST_M" class="Default">
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U7" pin="17" pinfunction="USIM_RST_17" pintype="passive"/>
+    </net>
+    <net code="50" name="/USIM_VDD" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="D3" pin="6" pinfunction="VDD_6" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="VDD_1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U7" pin="14" pinfunction="USIM_VDD_14" pintype="passive"/>
+    </net>
+    <net code="51" name="/VBAT_CELL" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="CELL+_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="BAT_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="BAT_3" pintype="passive"/>
+    </net>
+    <net code="52" name="/VBAT_MOD" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="VOUT_4" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="VOUT_5" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="EN_3" pintype="passive"/>
+      <node ref="U7" pin="57" pinfunction="VBAT1_57" pintype="passive"/>
+      <node ref="U7" pin="58" pinfunction="VBAT1_58" pintype="passive"/>
+      <node ref="U7" pin="59" pinfunction="VBAT2_59" pintype="passive"/>
+      <node ref="U7" pin="60" pinfunction="VBAT2_60" pintype="passive"/>
+    </net>
+    <net code="53" name="/VBUS" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="IN_13" pintype="passive"/>
+    </net>
+    <net code="54" name="/VDD_EXT" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="VCCB_6" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="VCCB_6" pintype="passive"/>
+      <node ref="U7" pin="7" pinfunction="VDD_EXT_7" pintype="passive"/>
+      <node ref="U8" pin="6" pinfunction="VCCB_6" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="VCCB_6" pintype="passive"/>
+    </net>
+  </nets>
+</export>

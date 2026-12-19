@@ -1,0 +1,68 @@
+{
+  "status": "error",
+  "error": "FreeRouting did not finish loading the board in 60s (no routing job started), so it was stopped. FreeRouting 2.2.4 can hang while normalizing some existing tracks; a longer --timeout-sec does not help. Nothing was routed; the board is unchanged.",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\test1\\AppData\\Local\\CopperPilot\\runtimes\\java\\25.0.4.1+1\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+        "-Djava.awt.headless=true",
+        "-jar",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+        "--gui.enabled=false",
+        "--router.job_timeout=00:02:55",
+        "-de",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.dsn",
+        "-do",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.ses",
+        "-mp",
+        "20",
+        "-inc",
+        "kicad_default__CP_SKIP",
+        "-da"
+      ],
+      "freerouting_options": {
+        "headless": true,
+        "disable_analytics": true,
+        "disable_logging": false,
+        "ignore_net_classes": [
+          "kicad_default__CP_SKIP"
+        ],
+        "extra_args": [],
+        "max_passes": 20
+      },
+      "option_warnings": [],
+      "returncode": 1,
+      "stdout_tail": "neTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n",
+      "stderr_tail": ".java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:180)\n\nException: java.awt.HeadlessException thrown from the UncaughtExceptionHandler in thread \"Thread-1\"\n",
+      "elapsed_sec": 60.43700000003446,
+      "freerouting_telemetry": {
+        "started_unrouted": null,
+        "final_score": null,
+        "final_unrouted": 0,
+        "total_passes": 0,
+        "cpu_seconds": null,
+        "peak_heap_mb": null,
+        "pass_history": [],
+        "board_unchanged": false,
+        "stopped_at_time_limit": false
+      },
+      "load_stalled": true
+    }
+  ],
+  "freerouting_telemetry": {
+    "started_unrouted": null,
+    "final_score": null,
+    "final_unrouted": 0,
+    "total_passes": 0,
+    "cpu_seconds": null,
+    "peak_heap_mb": null,
+    "pass_history": [],
+    "board_unchanged": false,
+    "stopped_at_time_limit": false
+  },
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "FreeRouting never finished loading the board (it hangs on some existing tracks). Remove the existing tracks of the nets you are routing (unroute_pcb_net), or route the whole board from a copy with no tracks, then route again. A longer --timeout-sec does not help.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ]
+}

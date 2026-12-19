@@ -1,0 +1,105 @@
+{
+  "status": "routed",
+  "pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\tmp\\staging\\pcb-unit1\\candidate\\gps_tracker.kicad_pcb",
+  "dsn_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.dsn",
+  "ses_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.ses",
+  "jar_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+  "output_pcb_path": "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\tmp\\staging\\pcb-unit1\\candidate\\gps_tracker.kicad_pcb",
+  "segment_count_before": 1187,
+  "segment_count_after": 1187,
+  "timings_sec": {
+    "import_pcbnew_sec": 0.07900000002700835,
+    "java_check_sec": 0.09299999999348074,
+    "download_jar_sec": 0.0,
+    "export_dsn_sec": 0.1720000000204891,
+    "freerouting_sec": 14.922000000020489,
+    "import_ses_sec": 0.18700000003445894
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\test1\\AppData\\Local\\CopperPilot\\runtimes\\java\\25.0.4.1+1\\jdk-25.0.4.1+1-jre\\bin\\java.exe",
+        "-Djava.awt.headless=true",
+        "-jar",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+        "--gui.enabled=false",
+        "--router.job_timeout=00:02:55",
+        "-de",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.dsn",
+        "-do",
+        "C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\gps_tracker.ses",
+        "-mp",
+        "20",
+        "-is",
+        "prioritized",
+        "-da"
+      ],
+      "freerouting_options": {
+        "headless": true,
+        "disable_analytics": true,
+        "disable_logging": false,
+        "ignore_net_classes": [],
+        "extra_args": [],
+        "max_passes": 20,
+        "item_selection_strategy": "prioritized"
+      },
+      "option_warnings": [],
+      "returncode": 0,
+      "stdout_tail": "2026-12-19 04:54:39.897 INFO   Freerouting v2.2.4 (build-date: 2026-05-13)\n2026-12-19 04:54:42.089 WARN   DSN file 'gps_tracker.dsn' was loaded with 9 warning(s).\n2026-12-19 04:54:42.189 INFO   New version available: v2.6.0\n2026-12-19 04:54:42.607 INFO   [772363\\8AD058] Job '772363\\8AD058' started at 2026-12-19T09:54:42.606902900Z.\n2026-12-19 04:54:43.895 ERROR  Error during routing passes\njava.lang.NullPointerException: Cannot load from object array because \"to_trace_entries\" is null\n\tat app.freerouting.board.ShapeSearchTree.merge_entries_in_front(ShapeSearchTree.java:175)\n\tat app.freerouting.board.SearchTreeManager.merge_entries_in_front(SearchTreeManager.java:245)\n\tat app.freerouting.board.PolylineTrace.combine_at_start(PolylineTrace.java:289)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:175)\n\tat app.freerouting.board.PolylineTrace.normalize(PolylineTrace.java:781)\n\tat app.freerouting.board.PolylineTrace.normalize(PolylineTrace.java:735)\n\tat app.freerouting.board.BasicBoard.normalize_traces(BasicBoard.java:830)\n\tat app.freerouting.autoroute.InsertFoundConnectionAlgo.get_instance(InsertFoundConnectionAlgo.java:87)\n\tat app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:241)\n\tat app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:1104)\n\tat app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:451)\n\tat app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:744)\n\tat app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:114)\n\tat app.freerouting.core.StoppableThread.run(StoppableThread.java:22)\n2026-12-19 04:54:52.159 INFO   [772363\\8AD058] Auto-router pass #1 on board 'd6109f0383d998e3114d2a450bad5f9f' was completed in 8.94 seconds with the score of 821.42 (274 unrouted), using 8.52 CPU seconds and the job allocated 1.95 GB of memory so far.\n2026-12-19 04:54:52.175 INFO   [772363\\8AD058] Board state has not changed since pass #1 (hash d6109f0383d998e3114d2a450bad5f9f). The auto-router cannot make further progress; stopping.\n2026-12-19 04:54:52.471 INFO   [772363\\8AD058] Auto-router session completed: started with 13 unrouted nets, completed in 9.65 seconds, final score: 989.70 (13 unrouted), using 8.52 total CPU seconds, 1.95 GB total allocated, and 547.42 MB peak heap usage.\n",
+      "stderr_tail": "2026-12-19 04:54:43.895 ERROR  Error during routing passes\njava.lang.NullPointerException: Cannot load from object array because \"to_trace_entries\" is null\n\tat app.freerouting.board.ShapeSearchTree.merge_entries_in_front(ShapeSearchTree.java:175)\n\tat app.freerouting.board.SearchTreeManager.merge_entries_in_front(SearchTreeManager.java:245)\n\tat app.freerouting.board.PolylineTrace.combine_at_start(PolylineTrace.java:289)\n\tat app.freerouting.board.PolylineTrace.combine(PolylineTrace.java:175)\n\tat app.freerouting.board.PolylineTrace.normalize(PolylineTrace.java:781)\n\tat app.freerouting.board.PolylineTrace.normalize(PolylineTrace.java:735)\n\tat app.freerouting.board.BasicBoard.normalize_traces(BasicBoard.java:830)\n\tat app.freerouting.autoroute.InsertFoundConnectionAlgo.get_instance(InsertFoundConnectionAlgo.java:87)\n\tat app.freerouting.autoroute.AutorouteEngine.autoroute_connection(AutorouteEngine.java:241)\n\tat app.freerouting.autoroute.BatchAutorouter.autoroute_item(BatchAutorouter.java:1104)\n\tat app.freerouting.autoroute.BatchAutorouter.autoroute_pass(BatchAutorouter.java:451)\n\tat app.freerouting.autoroute.BatchAutorouter.runBatchLoop(BatchAutorouter.java:744)\n\tat app.freerouting.management.RoutingJobSchedulerActionThread.thread_action(RoutingJobSchedulerActionThread.java:114)\n\tat app.freerouting.core.StoppableThread.run(StoppableThread.java:22)\n",
+      "elapsed_sec": 14.922000000020489,
+      "freerouting_telemetry": {
+        "started_unrouted": 13,
+        "final_score": 989.7,
+        "final_unrouted": 13,
+        "total_passes": 1,
+        "cpu_seconds": 8.52,
+        "peak_heap_mb": 547.42,
+        "pass_history": [
+          {
+            "pass": 1,
+            "time_sec": 8.94,
+            "score": 821.42,
+            "unrouted": 274,
+            "violations": 0
+          }
+        ],
+        "board_unchanged": true,
+        "final_violations": 0,
+        "stopped_at_time_limit": false
+      }
+    }
+  ],
+  "warnings": [],
+  "notes": [
+    "Using FreeRouting JAR at C:\\Users\\test1\\OneDrive\\Desktop\\Reedmesh\\kicad_gps_tracker\\.copperpilot\\skills\\kicad_autorouter\\cache\\freerouting-2.2.4.jar",
+    "After import, run fill_pcb_zones / kicad-cli pcb drc --refill-zones to regenerate copper pours.",
+    "status: routed means SES imported, not 100% connected. segment_count_* is not connectivity. Inspect freerouting_telemetry (final_unrouted, pass_history) before waiting on later DRC."
+  ],
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "Telemetry looks geometrically infeasible (score ~0 or board unchanged with nets unrouted). If earlier groups' copper blocks this group, unroute_pcb_net the blocker and route the stuck nets first; otherwise stop mutating. RCA then ask_user_question with DFM-backed numbers. Do not silently enlarge Edge.Cuts or relax KiCad rules.",
+    "Retune allowed flags in order: --max-passes/--timeout-sec, then optimizer strategy (-us/-is/-hr) and --threads, then a smaller --nets group or a different group order.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ],
+  "freerouting_telemetry": {
+    "started_unrouted": 13,
+    "final_score": 989.7,
+    "final_unrouted": 13,
+    "total_passes": 1,
+    "cpu_seconds": 8.52,
+    "peak_heap_mb": 547.42,
+    "pass_history": [
+      {
+        "pass": 1,
+        "time_sec": 8.94,
+        "score": 821.42,
+        "unrouted": 274,
+        "violations": 0
+      }
+    ],
+    "board_unchanged": true,
+    "final_violations": 0,
+    "stopped_at_time_limit": false
+  }
+}

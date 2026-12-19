@@ -1,0 +1,8 @@
+{
+  "status": "error",
+  "error": "Unknown net class 'Power'. DSN classes: kicad_default, Power,Default, RF_50,Default",
+  "next_actions": [
+    "Java exit 0 / status routed means SES imported or the process finished, not 100% connected. Inspect freerouting_telemetry, then run run_drc and list_nets.",
+    "Do not relax KiCad rules, --rules-file, Edge.Cuts, stackup, or via/track geometry as a routing lever without exhausted hyperparameter retries, RCA, DFM evidence, and ask_user_question."
+  ]
+}
